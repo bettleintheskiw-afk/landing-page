@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        /* Remove all default spacing around the images */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #000000; /* Matches the Parimatch black theme */
+            width: 100%;
+        }
+
+        /* Make images fill the screen width */
+        img {
+            display: block;
+            width: 100%;
+            height: auto;
+        }
+
+        /* Desktop logic */
+        .desktop-view {
+            display: block;
+        }
+
+        .mobile-view {
+            display: none;
+        }
+
+        /* Mobile logic: Switch images when screen is 786px or smaller */
+        @media (max-width: 786px) {
+            .desktop-view {
+                display: none !important;
+            }
+            .mobile-view {
+                display: block !important;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <a href="https://record.betonlineaffiliates.ag/_nXV6hICreGdp0Q9kx2kJbGNd7ZgqdRLk/1/">
+        <img src="betlap.png" class="desktop-view" alt="Desktop Promo">
+        
+        <img src="betmob.png" class="mobile-view" alt="Mobile Promo">
+    </a>
+
+</body>
+</html>
